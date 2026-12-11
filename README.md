@@ -1,4 +1,4 @@
-# Marks Tool
+git # Marks Tool
 A small command-line program that reads a list of marks and reports
 statistics about them.
 Laboratory project for Project Management (with Git), 1BCSL307A.
@@ -6,3 +6,5 @@ Laboratory project for Project Management (with Git), 1BCSL307A.
 cp .env.example .env
 python3 app.py
 a+b
+a-b
+
